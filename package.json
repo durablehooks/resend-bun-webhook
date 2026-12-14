@@ -1,0 +1,16 @@
+{
+  "name": "resend-bun-webhook",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "svix": "2.11.2"
+  },
+  "devDependencies": {
+    "durablehooks": "0.0.6"
+  },
+  "scripts": {
+    "start": "bun server.js",
+    "test": "node test.js"
+  }
+}
